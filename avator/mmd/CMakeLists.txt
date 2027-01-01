@@ -27,7 +27,7 @@ operit_prepare_git_source(
     OPERIT_BULLET3_BINARY_DIR
     bullet3
     "https://github.com/bulletphysics/bullet3.git"
-    "main"
+    "d3afe76132fc76b0f9b2359cbaef47a3766e7fbb"
 )
 
 add_subdirectory("${OPERIT_BULLET3_SOURCE_DIR}" "${OPERIT_BULLET3_BINARY_DIR}" EXCLUDE_FROM_ALL)
